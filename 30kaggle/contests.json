@@ -25,6 +25,17 @@
     },
     {
       "schema_version": 1,
+      "contest_id": "pervye-neyronki",
+      "name": "Первые нейронки",
+      "status": "not_finished",
+      "start_at": "2026-12-01T16:09:00Z",
+      "end_at": "2026-12-25T20:59:00Z",
+      "live_leaderboard_url": "https://quick-bison-9269.a.tuna.free/pervye-neyronki/leaderboard.json",
+      "final_leaderboard_url": "leaderboard-final.json",
+      "url": "contests/pervye-neyronki/"
+    },
+    {
+      "schema_version": 1,
       "contest_id": "simple-tabular",
       "name": "Простой классический табличный ML",
       "status": "not_finished",
