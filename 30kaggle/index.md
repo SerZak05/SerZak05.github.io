@@ -1,10 +1,10 @@
 ---
-title: 30 Kaggle contests
+title: 30 Kaggle
 ---
 ## Материалы
 
 - [Как сдать первую задачу]({{ '/30kaggle/tutorials/first-task.html' | relative_url }})
-- [Руководство по pytorch]({{ '/30kaggle/tutorials/pytorch.md' | relative_url }})
+- [Руководство по pytorch]({{ '/30kaggle/tutorials/pytorch.html' | relative_url }})
 
 ## Контесты
 
